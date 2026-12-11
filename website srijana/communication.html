@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communication | EduSmart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <h2><i class="fas fa-graduation-cap"></i> EduSmart</h2>
+        <p>Institute Management</p>
+
+        <nav>
+            <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="teachers.html"><i class="fas fa-chalkboard-teacher"></i> Teachers</a>
+            <a href="courses.html"><i class="fas fa-book"></i> Courses</a>
+            <a href="attendence.html"><i class="fas fa-calendar-check"></i> Attendance</a>
+            <a href="communication.html" class="active">
+                <i class="fas fa-comments"></i> Communication
+            </a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Communication</h2>
+            <div>Admin User <i class="fas fa-user-circle"></i></div>
+        </header>
+
+        <section class="page-content">
+
+            <div class="heading">
+                <div>
+                    <h1>Communication Center</h1>
+                    <p>Chat with teachers and students. Join meetings.</p>
+                </div>
+                <button onclick="openMeetingModal()">
+                    <i class="fas fa-plus"></i> Create Meeting
+                </button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>8</h3>
+                    <p>Total Users</p>
+                </div>
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Teachers</p>
+                </div>
+                <div class="stat-card">
+                    <h3>5</h3>
+                    <p>Students</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="messageCount">0</h3>
+                    <p>Messages Sent</p>
+                </div>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-btn active"
+                    onclick="showTab('chatTab', this)">
+                    Internal Chat
+                </button>
+                <button class="tab-btn"
+                    onclick="showTab('meetingTab', this)">
+                    Meetings
+                </button>
+                <button class="tab-btn"
+                    onclick="showTab('announcementTab', this)">
+                    Announcements
+                </button>
+            </div>
+
+            <!-- CHAT SECTION -->
+
+            <section id="chatTab" class="tab-panel active">
+
+                <div class="chat-layout">
+
+                    <div class="contacts-panel">
+                        <h3>Teachers & Students</h3>
+
+                        <input type="text" id="searchUser"
+                            placeholder="Search name..."
+                            oninput="searchContacts()">
+
+                        <div id="contactList"></div>
+                    </div>
+
+                    <div class="chat-panel">
+
+                        <div class="chat-header">
+                            <div>
+                                <h3 id="chatName">Select a User</h3>
+                                <small id="chatRole">Choose someone to chat</small>
+                            </div>
+                        </div>
+
+                        <div id="messagesArea" class="messages-area">
+                            <p class="welcome-message">
+                                Select a teacher or student to start chatting.
+                            </p>
+                        </div>
+
+                        <form id="messageForm" class="message-form">
+                            <input type="text" id="messageInput"
+                                placeholder="Type your message..."
+                                autocomplete="off" required>
+                            <button type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </section>
+
+          <section class="meeting-section">
+
+    <div class="meeting-header">
+        <div>
+            <h2><i class="fas fa-video"></i> Online Meetings</h2>
+            <p>Connect with teachers and students online.</p>
+        </div>
+        <a href="https://meet.google.com/new"
+           target="_blank"
+           class="create-meet-btn">
+            <i class="fas fa-plus"></i> Create Google Meet
+        </a>
+    </div>
+
+    <div class="meeting-form">
+
+        <h3>Schedule a Meeting</h3>
+
+        <label>Meeting Title</label>
+        <input type="text" id="meetingTitle"
+               placeholder="Enter meeting title">
+
+        <label>Organizer Name</label>
+        <input type="text" id="organizerName"
+               placeholder="Enter teacher or student name">
+
+        <label>Organizer Role</label>
+        <select id="organizerRole">
+            <option value="Teacher">Teacher</option>
+            <option value="Student">Student</option>
+        </select>
+
+        <label>Meeting Date</label>
+        <input type="date" id="meetingDate">
+
+        <label>Meeting Time</label>
+        <input type="time" id="meetingTime">
+
+        <label>Google Meet Link</label>
+        <input type="url" id="meetUrl"
+               placeholder="https://meet.google.com/abc-defg-hij">
+
+        <button type="button" id="saveMeeting">
+            <i class="fas fa-calendar-check"></i>
+            Save Meeting
+        </button>
+
+    </div>
+
+    <div class="upcoming-meetings">
+        <h3>Upcoming Meetings</h3>
+        <div id="meetingList">
+            <p>No meetings scheduled yet.</p>
+        </div>
+    </div>
+
+</section>
+
+
+            <!-- ANNOUNCEMENT SECTION -->
+
+            <section id="announcementTab" class="tab-panel">
+                <h2>Announcements</h2>
+
+                <div class="announcement-card">
+                    <h3>Welcome to EduSmart</h3>
+                    <p>Students and teachers can communicate here.</p>
+                    <small>Admin Announcement</small>
+                </div>
+
+                <div class="announcement-card">
+                    <h3>Class Update</h3>
+                    <p>Please check your upcoming class schedule.</p>
+                    <small>Teacher Announcement</small>
+                </div>
+            </section>
+
+        </section>
+    </main>
+</div>
+
+<!-- CREATE MEETING MODAL -->
+
+<div id="meetingModal" class="modal">
+    <div class="modal-content">
+        <h2>Create New Meeting</h2>
+
+        <form id="meetingForm">
+            <label>Meeting Title</label>
+            <input type="text" id="meetingTitle"
+                placeholder="Enter meeting title" required>
+
+            <label>Meeting Date</label>
+            <input type="date" id="meetingDate" required>
+
+            <label>Meeting Time</label>
+            <input type="time" id="meetingTime" required>
+
+            <label>Meeting Link</label>
+            <input type="url" id="meetingLink"
+                placeholder="Paste Google Meet link" required>
+
+            <button type="submit">Create Meeting</button>
+            <button type="button" onclick="closeMeetingModal()">
+                Cancel
+            </button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

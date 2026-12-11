@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Tutor | EduSmart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div>
+                <h2>EduSmart</h2>
+                <span>Institute Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AU</div>
+            <div>
+                <h4>Admin User</h4>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">MAIN MENU</p>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+
+            <a href="students.html">
+                <i class="fa-solid fa-user-graduate"></i> Students
+            </a>
+
+            <a href="teachers.html">
+                <i class="fa-solid fa-chalkboard-user"></i> Teachers
+            </a>
+
+            <a href="courses.html">
+                <i class="fa-solid fa-book-open"></i> Courses
+            </a>
+
+            <a href="batches.html">
+                <i class="fa-solid fa-users"></i> Batches
+            </a>
+
+            <p class="nav-heading">LEARNING</p>
+
+            <a href="live-classes.html">
+                <i class="fa-solid fa-video"></i> Live Classes
+            </a>
+
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-pen"></i> Assignments
+            </a>
+
+            <a href="exams.html">
+                <i class="fa-solid fa-clipboard-check"></i> Exams & Results
+            </a>
+
+            <a href="ai-tutor.html" class="active">
+                <i class="fa-solid fa-robot"></i> AI Tutor
+            </a>
+
+            <p class="nav-heading">COMMUNICATION</p>
+
+            <a href="communication.html">
+                <i class="fa-solid fa-comments"></i> Communication
+            </a>
+
+            <a href="notifications.html">
+                <i class="fa-solid fa-bell"></i> Notifications
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="help.html">
+                <i class="fa-solid fa-circle-question"></i> Help & Support
+            </a>
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="breadcrumb">
+                <span>Learning</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <strong>AI Tutor</strong>
+            </div>
+
+            <div class="topbar-right">
+                <button class="icon-btn" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="profile-avatar">AU</div>
+                    <span>Admin User</span>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <div class="page-heading">
+                <div>
+                    <h1>AI Tutor</h1>
+                    <p>Learn smarter with your personal AI learning assistant.</p>
+                </div>
+
+                <span class="ai-status">
+                    <span class="status-dot"></span>
+                    AI Assistant Demo
+                </span>
+            </div>
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div class="welcome-text">
+                    <span class="welcome-label">
+                        <i class="fa-solid fa-sparkles"></i> YOUR PERSONAL LEARNING ASSISTANT
+                    </span>
+
+                    <h2>Hello! How can I help you learn today?</h2>
+
+                    <p>
+                        Ask questions, understand difficult topics,
+                        and practice your knowledge.
+                    </p>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+            </section>
+
+            <!-- QUICK SUGGESTIONS -->
+            <section class="suggestions-section">
+
+                <div class="section-heading">
+                    <h3>What would you like to learn?</h3>
+                    <span>Choose a topic to get started</span>
+                </div>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card" data-question="Explain mathematics in simple words.">
+                        <div class="suggestion-icon purple">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h4>Mathematics</h4>
+                        <p>Understand formulas and problems</p>
+                    </button>
+
+                    <button class="suggestion-card" data-question="Explain science with simple examples.">
+                        <div class="suggestion-icon green">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <h4>Science</h4>
+                        <p>Explore scientific concepts</p>
+                    </button>
+
+                    <button class="suggestion-card" data-question="Help me improve my English grammar.">
+                        <div class="suggestion-icon orange">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <h4>English</h4>
+                        <p>Practice grammar and vocabulary</p>
+                    </button>
+
+                    <button class="suggestion-card" data-question="Explain computer programming for beginners.">
+                        <div class="suggestion-icon blue">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h4>Programming</h4>
+                        <p>Learn coding step by step</p>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- CHAT SECTION -->
+            <section class="chat-card">
+
+                <div class="chat-header">
+                    <div class="chat-title">
+                        <div class="bot-avatar">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+
+                        <div>
+                            <h3>EduSmart AI Tutor</h3>
+                            <p><span class="status-dot"></span> Ready to help you</p>
+                        </div>
+                    </div>
+
+                    <button class="clear-btn" id="clearChat">
+                        <i class="fa-solid fa-trash"></i>
+                        Clear Chat
+                    </button>
+                </div>
+
+                <div class="chat-messages" id="chatMessages" aria-live="polite">
+
+                    <div class="chat-date">Today</div>
+
+                    <div class="chat-message bot-message">
+                        <div class="message-avatar">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+
+                        <div class="message-content">
+                            <div class="message-bubble">
+                                Hello! Welcome to EduSmart AI Tutor.
+                                Ask me a question about your studies.
+                                I will help you understand the topic.
+                            </div>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CHAT INPUT -->
+                <form class="chat-input-area" id="chatForm">
+
+                    <div class="input-wrapper">
+                        <input
+                            type="text"
+                            id="questionInput"
+                            placeholder="Ask your question here..."
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="button" class="input-icon" id="voiceBtn"
+                                title="Voice input demo">
+                            <i class="fa-solid fa-microphone"></i>
+                        </button>
+                    </div>
+
+                    <button type="submit" class="send-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send
+                    </button>
+
+                </form>
+
+                <p class="chat-disclaimer">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Demo assistant: answers are sample responses, not live AI-generated answers.
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
